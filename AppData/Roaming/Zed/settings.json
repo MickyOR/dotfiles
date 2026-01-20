@@ -1,0 +1,22 @@
+{
+  "icon_theme": "Zed (Default)",
+  "base_keymap": "VSCode",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "buffer_font_family": "Hack Nerd Font Mono",
+  "terminal": {
+    "shell": {
+      "with_arguments": {
+        "program": "pwsh.exe",
+        "args": ["-NoLogo", "-NoProfileLoadTime"],
+        "title_override": "PowerShell",
+      },
+    },
+    "font_family": "Hack Nerd Font",
+  },
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
+}
